@@ -1,0 +1,19 @@
+.hero-section {
+  min-height: 620px;
+  background: linear-gradient(135deg, #f8fbff 0%, #eef4ff 100%);
+}
+
+.hero-visual {
+  min-height: 380px;
+  background: linear-gradient(145deg, #dbeafe 0%, #bfdbfe 100%);
+}
+
+.hero-visual .card {
+  border-radius: 1rem;
+}
+
+@media (max-width: 991.98px) {
+  .hero-section {
+    min-height: auto;
+  }
+}
